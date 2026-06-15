@@ -23,4 +23,7 @@ A Java-based project developed during my Java Internship at Empower SofTech.
 Baratam Juhitha
 
 ## Internship
-Certified Java Development Intern at Empower SofTech (Dec 2025 – May 2026)
+This project was developed as part of my Java Development Internship at Empower SofTech.
+
+## Certification
+Successfully completed Java Development Internship and received certification from Empower SofTech.
